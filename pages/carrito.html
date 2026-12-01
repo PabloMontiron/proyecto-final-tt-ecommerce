@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@100;200;300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <script src="https://kit.fontawesome.com/ba84170784.js" crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="../css/style.css">    
+<title>Carrito</title>
+</head>
+<body>
+    <header class="header">
+        <div class="header__cont-logo">
+            <a class="header__logo" href="./index.html">REMETIENDA</a>
+        </div>
+        <nav class="nav">
+            <ul class="nav__list">
+                <li class="nav__item"><a class="nav__link" href="../index.html">Inicio</a></li>
+                <li class="nav__item"><a class="nav__link" href="./productos.html">Productos</a></li>
+                <li class="nav__item"><a class="nav__link" href="./contacto.html">Contacto</a></li>
+                <li class="nav__item flex"><div class="nav__items flex"></div> <a class="nav__link" href="./carrito.html">Carrito</a><div class="nav__item cantidad-prod">0</div></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+
+        <!--Carrito-->
+        <section class="section-carrito">
+
+            <div class="section-carrito__items">
+
+                <div class="section-carrito__detalle">
+                    <h3 class="section-carrito__titulo">TU CARRITO</h3>
+                    <p class="section-carrito__contador-p"><span class="section-carrito__contador-span">3</span>productos</p>
+                    <div class="section-carrito__eliminar">
+                        <a href="#" class="section-carrito__eliminar-link">Vaciar carrito</a>
+                    </div>
+                </div>
+
+                <div class="section-carrito__item">
+                    <div class="section-carrito__img-container">
+                        <img class="section-carrito__img-prod" src="../img/remera_4.jpg">
+                    </div>
+                    <div class="section-carrito__detalles">
+                        <p class="section-carriro__nombre-prod">Remera Oversize Cyber Hand</p>
+                        <p class="section-carrito__precio-unitario">$ 32.000</p>
+                    </div>
+                    <div class="section-carrito__pildora">
+                        <div class="section-carrito__pildora-container">
+                            <button class="section-carrito__btn-descontar">-</button>
+                            <p class="section-carrito__btn-cant-actual">1</p>
+                            <button class="section-carrito__btn-agregar">+</button>
+                        </div>
+                    </div>
+                    <div class="section-carrito__precio-total">
+                        <p>$ 32.000</p>
+                    </div>
+                    <div class="section-carrito__eliminar-item">
+                        <i class="fa-regular fa-trash-can"></i>
+                    </div>
+                </div>
+
+                  <div class="section-carrito__item">
+                    <div class="section-carrito__img-container">
+                        <img class="section-carrito__img-prod" src="../img/accesorio_3.jpg">
+                    </div>
+                    <div class="section-carrito__detalles">
+                        <p class="section-carriro__nombre-prod">Remera Oversize Cyber Hand</p>
+                        <p class="section-carrito__precio-unitario">$ 32.000</p>
+                    </div>
+                    <div class="section-carrito__pildora">
+                        <div class="section-carrito__pildora-container">
+                            <button class="section-carrito__btn-descontar">-</button>
+                            <p class="section-carrito__btn-cant-actual">1</p>
+                            <button class="section-carrito__btn-agregar">+</button>
+                        </div>
+                    </div>
+                    <div class="section-carrito__precio-total">
+                        <p>$ 32.000</p>
+                    </div>
+                    <div class="section-carrito__eliminar-item">
+                        <i class="fa-regular fa-trash-can"></i>
+                    </div>
+                </div>
+                
+                  <div class="section-carrito__item">
+                    <div class="section-carrito__img-container">
+                        <img class="section-carrito__img-prod" src="../img/remera_6.jpg">
+                    </div>
+                    <div class="section-carrito__detalles">
+                        <p class="section-carriro__nombre-prod">Remera Oversize Cyber Hand</p>
+                        <p class="section-carrito__precio-unitario">$ 32.000</p>
+                    </div>
+                    <div class="section-carrito__pildora">
+                        <div class="section-carrito__pildora-container">
+                            <button class="section-carrito__btn-descontar">-</button>
+                            <p class="section-carrito__btn-cant-actual">1</p>
+                            <button class="section-carrito__btn-agregar">+</button>
+                        </div>
+                    </div>
+                    <div class="section-carrito__precio-total">
+                        <p>$ 32.000</p>
+                    </div>
+                    <div class="section-carrito__eliminar-item">
+                        <i class="fa-regular fa-trash-can"></i>
+                    </div>
+                </div>
+                 
+            </div>
+
+            <div class="section-carrito__resumen">
+                <div class="section-carrito__resumen-titulo">
+                    <p>RESUMEN DE<br>
+                    COMPRA</p>
+                </div>
+                <div class="section-carrito__total-container">
+                    <p class="section-carrito__total-texto">Total</p>
+                    <p class="section-carrito__signo-billete">$<span class="valor">96.000</span></p>
+                </div>
+                <button class="section-carrito__btn-finalizar-compra">Finalizar compra<i class="fa-solid fa-arrow-right"></i></button>
+                <li class="section-carrito__seguir-comprando"><a href="·" class="seguir-comprando__link">Seguir comprando</a></li>
+            </div>   
+        </section>
+
+    </main>
+    <!---->
+    <footer class="footer">
+        <span class="footer__autor">Pagina realizada por Pablo Montiron</span>
+        <ul class="footer__list">
+            <li class="footer__item"><i class="fa-brands fa-instagram"></i>Instagram</li>
+            <li class="footer__item"><i class="fa-brands fa-facebook"></i>Facebook</li>
+        </ul>
+    </footer>
+</body>
+</html>

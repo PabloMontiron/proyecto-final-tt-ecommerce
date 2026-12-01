@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@100;200;300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <script src="https://kit.fontawesome.com/ba84170784.js" crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="../css/style.css">    
+<title>Contacto</title>
+</head>
+
+
+<body>
+    <header class="header">
+        <div class="header__cont-logo">
+            <a class="header__logo" href="./index.html">REMETIENDA</a>
+        </div>
+        <nav class="nav">
+            <ul class="nav__list">
+                <li class="nav__item"><a class="nav__link" href="../index.html">Inicio</a></li>
+                <li class="nav__item"><a class="nav__link" href="./productos.html">Productos</a></li>
+                <li class="nav__item"><a class="nav__link" href="./contacto.html">Contacto</a></li>
+                <li class="nav__item flex"><div class="nav__items flex"></div> <a class="nav__link" href="./carrito.html">Carrito</a><div class="nav__item cantidad-prod">0</div></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <!--Inicio-->
+        <section class="section-contacto grid-column">
+
+            <div class="section-contacto__info">
+                <div class="section-contacto__msj">CONTACTO DIRECTO</div>
+
+                <h1 class="section-contacto__titulo">HABLAMOS<br><span class="section-contacto__titulo--destacado">CON VOS.</span></h1>
+                <!---->
+                <p class="section-contacto__texto">¿Tenés dudas sobre talles, envíos o pedidos?. Escribinos y te respondemos a la brevedad.</p>
+                <!---->
+                <div class="section-contacto__iconos">
+                    <div class="section-contacto__item">
+                        <i class="fa-solid fa-envelope"></i>
+                        <div class="section-contacto flex-items">
+                            <p class="section-contacto parrafo">Email</p>
+                            <p class="section-contacto parrafo">contacto@tumarca.com</p>
+                        </div>
+                    </div>
+                    <div class="section-contacto__item">
+                        <i class="fa-brands fa-whatsapp"></i>
+                        <div class="section-contacto flex-items">
+                            <p class="section-contacto parrafo">WhatsApp</p>
+                            <p class="section-contacto parrafo">221 123 4567</p>
+                        </div>
+                    </div>
+                    <div class="section-contacto__item">
+                        <i class="fa-solid fa-location-dot"></i>
+                        <div class="section-contacto flex-items">
+                            <p class="section-contacto parrafo">Ubicación</p>
+                            <p class="section-contacto parrafo">La Plata, Buenos Aires</p>
+                        </div>
+                    </div>
+                
+                </div>    
+            </div>
+
+            <div class="section-contacto__form">
+                <form class="form" action="#" method="POST">
+                    <label for="nombre"></label>
+                    <input class="form__input" type="text" id="nombre" name="nombre" placeholder="Nombre" required>
+                    <label for="email"></label>
+                    <input class="form__input" type="email" id="email" name="email" placeholder="Email" required>
+                    <label for="asunto"></label>
+                    <input class="form__input" type="text" id="asunto" name="asunto" placeholder="Asunto" required>
+                    <label for="Mensaje"></label>
+                    <textarea class="form__txt-area" id="mensaje" name="mensaje" placeholder="Mensaje" rows="7" ></textarea>
+                    <button type="submit" class="section-contacto__btn">Enviar mensaje</button>
+                </form>
+            </div>    
+        </section>
+    </main>
+    <!---->
+    <footer class="footer">
+        <span class="footer__autor">Pagina realizada por Pablo Montiron</span>
+        <ul class="footer__list">
+            <li class="footer__item"><i class="fa-brands fa-instagram"></i>Instagram</li>
+            <li class="footer__item"><i class="fa-brands fa-facebook"></i>Facebook</li>
+        </ul>
+    </footer>
+</body>
+
+</html>
