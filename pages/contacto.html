@@ -12,82 +12,81 @@
     <link rel="stylesheet" href="../css/style.css">    
 <title>Contacto</title>
 </head>
-
-
 <body>
-    <header class="header">
-        <div class="header__cont-logo">
-            <a class="header__logo" href="./index.html">REMETIENDA</a>
-        </div>
+    <header class="header glass">
+        <a class="header__logo" href="../index.html">REMETIENDA</a>
         <nav class="nav">
             <ul class="nav__list">
-                <li class="nav__item"><a class="nav__link" href="../index.html">Inicio</a></li>
-                <li class="nav__item"><a class="nav__link" href="./productos.html">Productos</a></li>
-                <li class="nav__item"><a class="nav__link" href="./contacto.html">Contacto</a></li>
-                <li class="nav__item flex"><div class="nav__items flex"></div> <a class="nav__link" href="./carrito.html">Carrito</a><div class="nav__item cantidad-prod">0</div></li>
+                <li class="nav__item">
+                    <a class="nav__link" href="../index.html">Inicio</a></li>
+                <li class="nav__item">
+                    <a class="nav__link" href="./productos.html">Productos</a></li>
+                <li class="nav__item">
+                    <a class="nav__link" href="./contacto.html">Contacto</a></li>
+                <li class="nav__item flex">
+                    <a class="nav__link nav__carrito" href="./carrito.html">Carrito<span class="nav__contador" id="contador-carrito">0</span></a>
+                </li>
             </ul>
         </nav>
     </header>
     <main>
-        <!--Inicio-->
-        <section class="section-contacto grid-column">
+        <!--CONTACTO-->
+        <section class="section-contacto grid-2-col">
+            <div class="section-contacto__info glass">
+                <div class="etiqueta">CONTACTO DIRECTO</div>
 
-            <div class="section-contacto__info">
-                <div class="section-contacto__msj">CONTACTO DIRECTO</div>
-
-                <h1 class="section-contacto__titulo">HABLAMOS<br><span class="section-contacto__titulo--destacado">CON VOS.</span></h1>
-                <!---->
-                <p class="section-contacto__texto">¿Tenés dudas sobre talles, envíos o pedidos?. Escribinos y te respondemos a la brevedad.</p>
+                <h3 class="titulo-ppal">HABLAMOS<br>
+                    <span class="texto-gradiente">CON VOS.</span>
+                </h3>
+                
+                <p class="section-descripcion">¿Tenés dudas sobre talles, envíos o pedidos? Escribinos y te respondemos a la brevedad.</p>
                 <!---->
                 <div class="section-contacto__iconos">
                     <div class="section-contacto__item">
                         <i class="fa-solid fa-envelope"></i>
-                        <div class="section-contacto flex-items">
-                            <p class="section-contacto parrafo">Email</p>
-                            <p class="section-contacto parrafo">contacto@tumarca.com</p>
+                        <div>
+                            <p class="section-contacto__dato-titulo">Email</p>
+                            <p class="section-contacto__dato-texto">contacto@remetienda.com</p>
                         </div>
                     </div>
                     <div class="section-contacto__item">
                         <i class="fa-brands fa-whatsapp"></i>
-                        <div class="section-contacto flex-items">
-                            <p class="section-contacto parrafo">WhatsApp</p>
-                            <p class="section-contacto parrafo">221 123 4567</p>
+                        <div>
+                            <p class="section-contacto__dato-titulo">WhatsApp</p>
+                            <p class="section-contacto__dato-texto">221 123 4567</p>
                         </div>
                     </div>
                     <div class="section-contacto__item">
                         <i class="fa-solid fa-location-dot"></i>
-                        <div class="section-contacto flex-items">
-                            <p class="section-contacto parrafo">Ubicación</p>
-                            <p class="section-contacto parrafo">La Plata, Buenos Aires</p>
+                        <div>
+                            <p class="section-contacto__dato-titulo">Ubicación</p>
+                            <p class="section-contacto__dato-texto">La Plata, Buenos Aires</p>
                         </div>
                     </div>
-                
                 </div>    
             </div>
 
-            <div class="section-contacto__form">
-                <form class="form" action="#" method="POST">
+            <div class="section-contacto__form glass">
+                <form class="form" id="form-contacto" action="#" method="POST">
                     <label for="nombre"></label>
                     <input class="form__input" type="text" id="nombre" name="nombre" placeholder="Nombre" required>
                     <label for="email"></label>
                     <input class="form__input" type="email" id="email" name="email" placeholder="Email" required>
                     <label for="asunto"></label>
                     <input class="form__input" type="text" id="asunto" name="asunto" placeholder="Asunto" required>
-                    <label for="Mensaje"></label>
-                    <textarea class="form__txt-area" id="mensaje" name="mensaje" placeholder="Mensaje" rows="7" ></textarea>
-                    <button type="submit" class="section-contacto__btn">Enviar mensaje</button>
+                    <label for="mensaje"></label>
+                    <textarea class="form__txt-area" id="mensaje" name="mensaje" placeholder="Mensaje" rows="7" maxlength="250"></textarea>
+                    <button type="submit" class="btn btn--full-width">Enviar mensaje</button>
                 </form>
             </div>    
         </section>
     </main>
-    <!---->
-    <footer class="footer">
-        <span class="footer__autor">Pagina realizada por Pablo Montiron</span>
+    <footer class="footer glass">
+        <span class="footer__firma">Proyecto para Talento Tech</span>
         <ul class="footer__list">
             <li class="footer__item"><i class="fa-brands fa-instagram"></i>Instagram</li>
             <li class="footer__item"><i class="fa-brands fa-facebook"></i>Facebook</li>
         </ul>
     </footer>
 </body>
-
 </html>
