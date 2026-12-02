@@ -125,8 +125,7 @@ main {
     letter-spacing: .5px;
     text-decoration: none;
     cursor: pointer;
-    /**/
-    transition: transform .3s ease, background .3s ease, border-color .3s ease, box-shadow .3s ease, color .3s ease;
+    transition: transform .3s, background .3s, border-color .3s, box-shadow .3s, color .3s;
 }
 
 .btn--full-width {
@@ -209,7 +208,7 @@ main {
     font-size: .9rem;
     font-weight: 500;
     color: #18181B;
-    transition: color .2s ease;
+    transition: color .2s;
 }
 
 .nav__link:hover {
@@ -261,7 +260,7 @@ main {
     align-items: center;
     gap: .5rem;
     cursor: pointer;
-    transition: color .2s ease;
+    transition: color .2s;
 }
 
 .footer__item:hover {
@@ -448,7 +447,7 @@ main {
     font-size: 1rem;
     color: #18181B;
     background: #FFFFFF80;
-    transition: border-color .3s ease, box-shadow .3s ease, background .3s ease;
+    transition: border-color .3, box-shadow .3s, background .3s;
 }
 
 .form__input {
@@ -492,249 +491,178 @@ main {
     display: grid;
     grid-template-columns: 2fr 1fr;
     gap: 1.2rem;
-}
-
-.section-carrito__item {
-    border-bottom: 1px solid #18181B1A;
-    display: flex;
-    align-items: center;
-
-    gap: 2rem;
-    padding: 1.5rem 0;
+    align-items: stretch;
 }
 
 .section-carrito__items,
 .section-carrito__resumen {
-    background: #FFFFFF73;
-    border: 1.5px solid #FFFFFFCC;
-    border-radius: 1rem;
-    backdrop-filter: blur(16px);
-    box-shadow: 0 8px 32px #18181B14,
-    inset 0 1px 1px #FFFFFFE6;
-    padding: 3rem;
+    padding: 2.5rem;
 }
 
-.section-carrito__items {
-    width: 100%;
-    display: flex;
-    flex-direction: column;
-}
-
-
+/* COL IZQUIERDA */
 .section-carrito__detalle {
     display: flex;
     align-items: center;
-    justify-content: center;
     gap: 1rem;
+    padding-bottom: 1.5rem;
 }
 
-.section-carrito__contador-span {
-    margin-right: .7rem;
-}
-
-.section-carrito__titulo {
-    font-size: 1.85rem;
-    font-weight: 800;
+.section-carrito__titulo,
+.section-carrito__resumen-titulo {
+    font-size: 1.8rem;
+    font-weight: 1rem;
+    line-height: 1.15rem;
     color: #18181B;
-    min-width: max-content;
 }
 
 .section-carrito__contador {
-    font-size: 1rem;
-    font-weight: 400;
-    color: #52525B;   
+    font-size: .9rem;
+    color: #71717A;   
 }
 
-.section-carrito__eliminar {
+.section-carrito__vaciar {
     margin-left: auto;
-}
-
-.section-carrito__eliminar p {
-    font-size: 1rem;
+    background: none;
+    border: none;
+    font-size: .9rem;
     font-weight: 500;
-    color: #3F3F46;  
-}
-
-.section-carrito__eliminar-link {
-    text-decoration: none;
-    cursor: pointer;
     color: #3F3F46;
-    font-weight: 400;
-    font-size: 1.1rem;
+    text-decoration: underline;
+    cursor: pointer;
+    transition: color .2s;
 }
 
-.section-carrito__eliminar-link:hover {
+.section-carrito__vaciar:hover {
     color: #EF4444;
 }
 
-/* CONTENEDOR MINIATURA ? */
+/* seccion por c/ item */
+.section-carrito__item {
+    display: grid;
+    grid-template-columns: 5.5rem 1fr repeat(3,auto);
+    align-items: center;
+    gap: 1.5rem;
+    padding: 1.5rem 0;
+    border-bottom: 1px solid #18181B1A;
+}
 
-/* Item - nombre prod - precio unit - pildora cant - subtotal item - icono trash */
-.section-carriro__nombre-prod {
-    font-size: 1.1rem;
+/* saco el borde inferior del ultimo item del carrito */
+.section-carrito__item:last-child {
+    border-bottom: none;
+}
+
+.section-carrito__img {
+    width: 80px;
+    height: 80px;
+    border-radius: .8rem;
+    background: #EAE7E1;
+}
+
+.section-carrito__nombre {
+    font-size: 1rem;
     font-weight: 600;
     color: #18181B;
 }
 
 .section-carrito__precio-unitario {
-    font: 1rem;
-    font-weight: 600;
+    font-size: .9rem;
+    font-weight: 500;
     color: #3F3F46;
 }
 
-.section-carrito__pildora-container {
+/* PILDORA CANTIDAD */
+.section-carrito__pildora {
+    display: flex;
+    align-items: center;
+    gap: .9rem;
+    padding: .4rem 1rem;
+    border-radius: 2rem;
     background: #FFFFFF80;
     border: 1px solid #18181B1A;
-    display: flex;
-    justify-content: center;
-    align-items: center;
 }
 
-.section-carrito__btn-descontar,
-.section-carrito__btn-agregar {
+.section-carrito__btn-cant {
+    width: 25px;
+    height: 25px;
+    border: none;
+    border-radius: 50%;
+    background: #18181B12;
+    color: #18181B;
+    font-size: 1rem;
+    font-weight: 600;
     cursor: pointer;
+    transition: background .2s;
 }
 
-.section-carrito__btn-descontar,
-.section-carrito__btn-agregar,
-.section-carrito__btn-cant-actual {
+.section-carrito__btn-cant:hover {
+    background: #18181B24;
+}
+
+.section-carrito__cant-actual {
     font-size: 1rem;
     font-weight: 500;
+    min-width: 1.2rem;
+    text-align: center;
 }
 
-
-/* img item */
-.section-carrito__img-prod {
-    width: 100%;
-    max-width: 8rem;
-    object-fit: cover;
-    border-radius: 1rem;
-}
-
-/* Pildora */
-.section-carrito__item,
-.section-carrito__detalles,
-.section-carrito__pildora,
-.section-carrito__precio-total,
-.section-carrito__eliminar-item {
-    flex-grow: 1;
-}
-
-.section-carrito__pildora-container {
-    display: flex;
-    gap: 1rem;
-    padding: .5rem 1.5rem;
-    border-radius: 2rem;
-}
-
-.section-carrito__btn-descontar,
-.section-carrito__btn-agregar {
-    border: none;
-    padding: .1rem .5rem;
-    background: #18181811;
-    border-radius: 100%;
-}
-
-.section-carrito__precio-total {
+.section-carrito__subtotal {
+    font-size: 1.1rem;
+    font-weight: 700;
+    color: #18181B;
     min-width: max-content;
+}
 
-    font-size: 1.2rem;
+
+.section-carrito__btn-eliminar {
+    background: none;
+    border: none;
+    color: #71717A;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: color .2s;
+}
+
+.section-carrito__btn-eliminar:hover {
+    color: #EF4444;
+}
+
+/* COL DERECHA - RESUMEN */
+
+.section-carrito__resumen-titulo {
+    line-height: 1;
+    margin-bottom: 1.8rem;
+}
+
+.section-carrito__total {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1.25rem 0;
+    margin-top: 1.5rem;
+    margin-bottom: 1.5rem;
+    border-top: 1px solid #18181B1A;
+    font-size: 1.1rem;
     font-weight: 700;
     color: #18181B;
 }
 
-.fa-regular.fa-trash-can {
-    cursor: pointer;
-    color: #18181B66;
+.section-carrito__seguir {
+    margin-top: 1.5rem;
 }
 
-/* Carrito - resumen */
-
-.section-carrito__resumen-titulo {
-    font-size: 2.5rem;
-    font-weight: 800;
-    color: #18181B;
-    min-width: max-content;
-    margin-bottom: 2rem;
-}
-
-.section-carrito__subtotal-texto,
-.section-carrito__subtotal-precio,
-.section-carrito__total-container {
+.section-carrito__seguir-link {
+    font-size: .9rem;
     font-weight: 500;
+    color: #3F3F46;
+    transition: color .2s;
+}
+
+.section-carrito__seguir-link:hover {
     color: #18181B;
-    font-size: 1.1rem;
-    margin-bottom: 2rem;
-    display: flex;
-    justify-content: space-between;
-
 }
 
-.section-carrito__btn-finalizar-compra {
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    padding: 1rem 0;
-    border-radius: 2rem;
-    border: 1px solid #A858F74D;
-    background: #FFFFFF73; 
-    color: #18181B;
-    font-weight: 400;
-    cursor: pointer;
-    width: 100%;
-    font-size: 1rem;
-    gap: .8rem;
-    margin-bottom: 2rem;
-    transition: .3s ease, background .3s, border-color .3s, box-shadow .3s ease;
-    backdrop-filter: blur(10px);
-    box-shadow: inset 0 1PX 1px #FFFFFFCC;
-    position: relative;
-    overflow: hidden;
-}
 
-.section-carrito__btn-finalizar-compra:hover {
-    background: linear-gradient(90deg, #9333EA 0%, #06B6D4 100%);
-    border-color: #FFFFFF99;
-    transform: translateY(-2px);
-    box-shadow: -4px 4px 16px #A855F759,
-                 4px 4px 16px #22D3EE59; 
-    color: #FFFFFF;
-}
 
-.section-carrito__btn-finalizar-compra::after {
-    content: "";
-    position: absolute;
-    top: 0;
-    left: -100%;
-    width: 60%;
-    height: 100%;
-    background: linear-gradient(90deg, transparent, #FFFFFF59, transparent);
-    transition: left .5s ease;
-}
-
-.section-carrito__btn-finalizar-compra:hover::after {
-    left: 140%;
-}
-
-.fa-solid.fa-arrow-right {
-    color: #383838;
-
-}
-
-.section-carrito__btn-finalizar-compra:hover .fa-solid.fa-arrow-right {
-    color: #FFFFFF;
-}
-
-.section-carrito__seguir-comprando {
-    list-style: none;
-    text-align: center;
-}
-
-.seguir-comprando__link {
-
-    color: #181818;
-    font-weight: 400;
-}
 
 
 
