@@ -507,6 +507,12 @@ main {
     padding-bottom: 1.5rem;
 }
 
+.section-carrito__detalle-item {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
 .section-carrito__titulo,
 .section-carrito__resumen-titulo {
     font-size: 1.8rem;
@@ -539,7 +545,7 @@ main {
 /* seccion por c/ item */
 .section-carrito__item {
     display: grid;
-    grid-template-columns: 5.5rem 1fr repeat(3,auto);
+    grid-template-columns: 5rem 1.5fr 1fr auto auto;
     align-items: center;
     gap: 1.5rem;
     padding: 1.5rem 0;
@@ -579,6 +585,8 @@ main {
     border-radius: 2rem;
     background: #FFFFFF80;
     border: 1px solid #18181B1A;
+    width: max-content;
+    justify-self: start;
 }
 
 .section-carrito__btn-cant {
