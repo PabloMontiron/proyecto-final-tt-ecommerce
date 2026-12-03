@@ -1,0 +1,137 @@
+[
+  {
+    "id": 1,
+    "nombre": "Remera Oversize Cyber Eye",
+    "descripcion": "Algodón pesado 240g color negro con estampa central cyber-sigilism en violeta y cromo.",
+    "precio": 32000,
+    "categoria": "remeras",
+    "imagen": "/img/remera_0.jpg",
+    "alt": "Remera negra oversize con estampa cyber eye"
+  },
+  {
+    "id": 2,
+    "nombre": "Remera Oversize Neon Wave",
+    "descripcion": "Algodón pesado 240g gris oscuro con gráfico futurista en tonos cian y púrpura.",
+    "precio": 32000,
+    "categoria": "remeras",
+    "imagen": "/img/remera_1.jpg",
+    "alt": "Remera gris oscuro oversize con estampa neon wave"
+  },
+  {
+    "id": 3,
+    "nombre": "Remera Oversize Chrome Star",
+    "descripcion": "Algodón pesado 240g gris carbón con estrella metálica en estética cromo líquido.",
+    "precio": 32000,
+    "categoria": "remeras",
+    "imagen": "/img/remera_2.jpg",
+    "alt": "Remera gris carbón oversize con estrella cromada"
+  },
+  {
+    "id": 4,
+    "nombre": "Remera Oversize Cyber Moth",
+    "descripcion": "Algodón pesado 240g color negro con estampa de mariposa metálica en violeta neón.",
+    "precio": 34000,
+    "categoria": "remeras",
+    "imagen": "/img/remera_3.jpg",
+    "alt": "Remera negra oversize con mariposa cyber"
+  },
+  {
+    "id": 5,
+    "nombre": "Remera Oversize Glitch Core",
+    "descripcion": "Algodón pesado 240g color negro con ilustración central en violeta eléctrico.",
+    "precio": 34000,
+    "categoria": "remeras",
+    "imagen": "/img/remera_4.jpg",
+    "alt": "Remera negra oversize con estampa glitch core"
+  },
+  {
+    "id": 6,
+    "nombre": "Remera Oversize Sigil Matrix",
+    "descripcion": "Algodón pesado 240g gris oscuro con trama tribal futurista en cian y plata.",
+    "precio": 33000,
+    "categoria": "remeras",
+    "imagen": "/img/remera_5.jpg",
+    "alt": "Remera gris oscuro oversize con trama sigil matrix"
+  },
+  {
+    "id": 7,
+    "nombre": "Remera Oversize Frost Chrome",
+    "descripcion": "Algodón pesado 240g blanco hueso con estampa holográfica en azul y violeta.",
+    "precio": 35000,
+    "categoria": "remeras",
+    "imagen": "/img/remera_6.jpg",
+    "alt": "Remera blanco hueso oversize con estampa frost chrome"
+  },
+  {
+    "id": 8,
+    "nombre": "Remera Oversize System Vision",
+    "descripcion": "Algodón pesado 240g blanco hueso con póster gráfico retro-futurista en el frente.",
+    "precio": 35000,
+    "categoria": "remeras",
+    "imagen": "/img/remera_7.jpg",
+    "alt": "Remera blanco hueso oversize con gráfico system vision"
+  },
+  {
+    "id": 9,
+    "nombre": "Remera Oversize Liquid Wings",
+    "descripcion": "Algodón pesado 240g blanco hueso con diseño simétrico en cromo líquido y lila.",
+    "precio": 35000,
+    "categoria": "remeras",
+    "imagen": "/img/remera_8.jpg",
+    "alt": "Remera blanco hueso oversize con estampa liquid wings"
+  },
+  {
+    "id": 10,
+    "nombre": "Collar Cyber Drop",
+    "descripcion": "Cadena de acero quirúrgico con dije en cromo líquido y piedra azul eléctrico.",
+    "precio": 18500,
+    "categoria": "accesorios",
+    "imagen": "/img/accesorio_1.jpg",
+    "alt": "Collar metálico con dije cyber drop azul"
+  },
+  {
+    "id": 11,
+    "nombre": "Collar Liquid Butterfly",
+    "descripcion": "Cadena fina plateada con dije de mariposa orgánica en cromo líquido y centro violeta.",
+    "precio": 19500,
+    "categoria": "accesorios",
+    "imagen": "/img/accesorio_2.jpg",
+    "alt": "Collar plateado con dije de mariposa cromada"
+  },
+  {
+    "id": 12,
+    "nombre": "Collar Aqua Core",
+    "descripcion": "Cadena de acero pulido con dije encapsulado en metal fundido y gema cian.",
+    "precio": 18000,
+    "categoria": "accesorios",
+    "imagen": "/img/accesorio_3.jpg",
+    "alt": "Collar de acero con gema cian"
+  },
+  {
+    "id": 13,
+    "nombre": "Collar Double Thorn",
+    "descripcion": "Collar doble capa en acero plateado con dije de cristal amatista y terminación orgánica.",
+    "precio": 22000,
+    "categoria": "accesorios",
+    "imagen": "/img/accesorio_4.jpg",
+    "alt": "Collar doble capa con dije violeta"
+  },
+  {
+    "id": 14,
+    "nombre": "Collar Orb Halo",
+    "descripcion": "Cadena minimalista con dije circular en cromo líquido y esfera iridiscente cian.",
+    "precio": 19000,
+    "categoria": "accesorios",
+    "imagen": "/img/accesorio_5.jpg",
+    "alt": "Collar minimalista con dije circular cian"
+  },
+  {
+    "id": 15,
+    "nombre": "Collar Heavy Chrome Chain",
+    "descripcion": "Doble cadena gruesa de acero quirúrgico con dije central tribal en cromo y violeta.",
+    "precio": 24000,
+    "categoria": "accesorios",
+    "imagen": "/img/accesorio_6.jpg",
+    "alt": "Collar doble cadena gruesa con dije cromado"
+  }
+]
