@@ -8,6 +8,6 @@ export const obtenerCarrito = () => {
     return JSON.parse(localStorage.getItem(KEY)) || [];
 };
 
-export const vaciarCarrito = () => {
+export const eliminarCarritoStorage = () => {
     localStorage.removeItem(KEY);
 }

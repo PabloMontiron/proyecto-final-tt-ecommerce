@@ -39,26 +39,33 @@
                 <div class="section-carrito__detalle">
                     <h2 class="section-carrito__titulo">TU CARRITO</h2>
                     <p class="section-carrito__contador">
-                        <span class="section-carrito">3</span>productos
+                        <span class="section-carrito" id="contador-items-carrito"></span>productos
                     </p>
+                    <!--
                     <button class="section-carrito__vaciar" id="btn-vaciar-carrito">
                         Vaciar carrito
                     </button>
+                    -->
                 </div>
                 <!--LISTA DE ITEMS - COL IZQUIERDA-->
+               
                 <div class="section-carrito__lista" id="carrito-lista">
-                    
+                    <!--
                     <article class="section-carrito__item">
+
                         <img class="section-carrito__img" src="../img/remera_4.jpg" alt="Remera Oversize Cyber Hand">                    
+                        
                         <div class="section-carrito__detalle-item">
                             <p class="section-carrito__nombre">Remera Oversize Cyber Hand</p>
                             <p class="section-carrito__precio-unitario">$ 32.000</p>
                         </div>
+
                         <div class="section-carrito__pildora">
                             <button class="section-carrito__btn-cant" type="button">-</button>
                             <span class="section-carrito__cant-actual">1</span>
                             <button class="section-carrito__btn-cant" type="button">+</button>
                         </div>
+
                         <p class="section-carrito__subtotal">$ 32.000</p>
                         <button class="section-carrito__btn-eliminar" type="button">
                             <i class="fa-regular fa-trash-can"></i>
@@ -98,10 +105,15 @@
                             <i class="fa-regular fa-trash-can"></i>
                         </button>
                     </article>
+                    -->
                 </div>
             </div>
+            
+
             <!--RESUMEN COL DERECHA-->
-            <div class="section-carrito__resumen glass">
+            
+            
+            <div class="section-carrito__resumen glass" id="carrito-resumen">
                 <h3 class="section-carrito__resumen-titulo">
                     RESUMEN DE<br>COMPRA
                 </h3>
@@ -116,9 +128,10 @@
                     <a href="./productos.html" class="section-carrito__seguir-link">Seguir comprando</a>
                 </p>
             </div>
+        
         </section>
     </main>
-
+    
     <footer class="footer glass">
         <span class="footer__firma">Proyecto para Talento Tech</span>
         <ul class="footer__list">

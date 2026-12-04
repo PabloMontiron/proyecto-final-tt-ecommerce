@@ -669,6 +669,20 @@ main {
     color: #18181B;
 }
 
+/* MENSAJE NO PRODUCTOS EN EL CARRITO */
+.contenedor-mensaje {
+    width: 100%;
+    
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.mensaje-carrito-vacio {
+    font-size: 1rem;
+    font-weight: 400;
+}
+
 /*---------
     FIN CSS                     
 /*--------*/

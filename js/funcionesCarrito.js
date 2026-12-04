@@ -20,18 +20,27 @@ export const agregarAlCarrito = (producto) => {
     mostrarMensaje("Se agrego el producto al carrito");
 };
 
-export const eliminarProducto = (indice) => {
-    const carrito = obtenerCarrito();
-    carrito.splice(indice,1);
+export const eliminarProducto = (id) => {
+    // lo trae del localStorage
+    const carrito = obtenerCarrito()
+
+    // sliple => elimina un índice de un array
+    carrito.splice(id,1);
+
     // persisto los cambios enviando ese nuevo carrito al storage
     guardarCarrito(carrito);
+
     // actualizo la cantidad 
     actualizarContador(carrito);
+
+    // informo al usuario con una ventana emergente
     mostrarMensaje("Se quito el producto del carrito");
 };
 
 export const vaciarCarrito = () => {
+    // confirm retorna un boolean
     const confirmacion = confirm("Se eliminara el carrito de forma total. ¿Confirma la operación?");
+    
     if (confirmacion) {
         eliminarCarritoStorage();
         actualizarContador([]);
